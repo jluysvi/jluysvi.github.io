@@ -3,8 +3,8 @@
 @import "minima";
 
 body {
-  background: #1a1a1a;
-  color: #d4d4d4;
+  background: #111;
+  color: #e6dcc3;
   font-family: Georgia, "Palatino Linotype", "Book Antiqua", Palatino, serif;
   font-size: 1.125rem;
   line-height: 1.75;
@@ -26,7 +26,7 @@ header {
   }
 
   a {
-    color: #f0f0f0;
+    color: #e6dcc3;
     text-decoration: none;
   }
 }
@@ -37,22 +37,22 @@ main {
 }
 
 a {
-  color: #88b8e8;
+  color: #6baed6;
 
   &:visited {
-    color: #b088e8;
+    color: #6baed6;
   }
 }
 
 h1, h2, h3, h4, h5, h6 {
-  color: #eeeeee;
+  color: #f0ead6;
   font-weight: 400;
 }
 
 footer {
   padding-bottom: 2rem;
   font-size: 0.9rem;
-  color: #888;
+  color: #666;
 }
 
 .site-title {
@@ -81,7 +81,7 @@ footer {
   .post-meta {
     display: block;
     font-size: 0.9rem;
-    color: #888;
+    color: #666;
     margin-top: 0.2rem;
   }
 }
@@ -101,7 +101,7 @@ footer {
   }
 
   code {
-    background: #2d2d2d;
+    background: #1e1e1e;
     padding: 0.15em 0.4em;
     border-radius: 3px;
     font-size: 0.9em;
@@ -109,7 +109,7 @@ footer {
   }
 
   pre {
-    background: #2d2d2d;
+    background: #1e1e1e;
     padding: 1rem;
     border-radius: 4px;
     overflow-x: auto;
@@ -121,10 +121,10 @@ footer {
   }
 
   blockquote {
-    border-left: 3px solid #555;
+    border-left: 3px solid #444;
     margin-left: 0;
     padding-left: 1rem;
-    color: #bbb;
+    color: #c4b99a;
   }
 
   img {
@@ -134,10 +134,10 @@ footer {
 
 hr {
   border: none;
-  border-top: 1px solid #333;
+  border-top: 1px solid #222;
   margin: 2rem 0;
 }
 
 .site-footer {
-  border-top: 1px solid #333;
+  border-top: 1px solid #222;
 }
